@@ -1,19 +1,45 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <title>Satori Task Tracker Privacy Policy</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Privacy Policy for Satori Task Tracker browser extension.">
+    <title>Privacy Policy – Satori Task Tracker</title>
     <style>
         body {
             font-family: Arial, sans-serif;
             max-width: 800px;
             margin: 40px auto;
-            line-height: 1.6;
+            line-height: 1.7;
             padding: 20px;
+            color: #222;
         }
+
         h1 {
             border-bottom: 1px solid #ddd;
             padding-bottom: 10px;
+        }
+
+        h2 {
+            margin-top: 30px;
+            font-size: 1.25rem;
+        }
+
+        a {
+            color: #1769aa;
+        }
+
+        .updated {
+            color: #666;
+            font-size: 0.9rem;
+        }
+
+        .warning {
+            background: #fff4e5;
+            border-left: 4px solid #e6a23c;
+            padding: 12px 16px;
+            margin: 20px 0;
         }
     </style>
 </head>
@@ -21,31 +47,212 @@
 
 <h1>Privacy Policy for Satori Task Tracker</h1>
 
+<p class="updated">
+    <strong>Last updated:</strong> 2026-12-18
+</p>
+
+<h2>1. Introduction</h2>
+
 <p>
-Satori Task Tracker extension does not collect, store, or transmit any personal user data.
+    Satori Task Tracker is an independent browser extension designed to help
+    users track their progress on tasks available on the Satori TCS UJ website.
 </p>
 
 <p>
-The extension operates entirely locally in the user's browser and only processes content from the Satori TCS UJ website to display problem-solving status and progress indicators.
+    This extension is not affiliated with or officially endorsed by
+    Jagiellonian University or the developers of Satori.
 </p>
 
 <p>
-No data is sent to external servers. No analytics, tracking, or user profiling is performed.
+    This Privacy Policy explains what information the extension processes,
+    how it is stored, and when it is transmitted to external services.
+</p>
+
+<h2>2. Information Processed</h2>
+
+<p>The extension may process the following information:</p>
+
+<ul>
+    <li>Task-solving statuses.</li>
+    <li>Task deadlines and other locally configured task information.</li>
+    <li>Notes written by users.</li>
+    <li>The display name associated with the user's Satori account.</li>
+    <li>Contest and task identifiers.</li>
+    <li>Note modification timestamps and synchronization metadata.</li>
+</ul>
+
+<p>
+    The extension processes information from the Satori website to provide
+    its functionality.
+</p>
+
+<h2>3. Local Storage</h2>
+
+<p>
+    By default, information created by the extension is stored locally
+    in the user's browser.
 </p>
 
 <p>
-All stored information (such as solved problem status) is saved locally in the browser using localStorage and is not shared or transmitted anywhere.
+    This includes task statuses, deadlines, and notes when cloud
+    synchronization is disabled.
 </p>
 
 <p>
-The extension does not sell or share any user data with third parties.
+    Locally stored information is not intentionally transmitted to
+    external servers unless the user enables cloud synchronization.
+</p>
+
+<h2>4. Cloud Synchronization</h2>
+
+<p>
+    Cloud synchronization is optional and disabled by default.
 </p>
 
 <p>
-If you have any questions, you can contact the developer via the Chrome Web Store listing.
+    When enabled, notes and the information required to associate them
+    with the correct user and contest are transmitted to and stored using
+    Supabase.
 </p>
 
-<p><strong>Last updated:</strong> 2026-06-05</p>
+<p>The synchronized information includes:</p>
+
+<ul>
+    <li>The user's Satori display name.</li>
+    <li>Contest identifiers.</li>
+    <li>Task identifiers.</li>
+    <li>Note contents.</li>
+    <li>Modification timestamps and deletion metadata.</li>
+</ul>
+
+<p>
+    Cloud synchronization allows users to access their notes across
+    multiple devices.
+</p>
+
+<h2>5. Third-Party Service Provider</h2>
+
+<p>
+    Cloud synchronization uses Supabase, a third-party backend and
+    database service provider.
+</p>
+
+<p>
+    The project's database is hosted in the
+    <strong>West EU (Ireland) region (eu-west-1)</strong>.
+</p>
+
+<p>
+    Information transmitted for synchronization is stored on Supabase
+    infrastructure and is subject to Supabase's own terms and privacy
+    practices.
+</p>
+
+<p>
+    Supabase Privacy Policy:
+    <a href="https://supabase.com/privacy" target="_blank" rel="noopener noreferrer">
+        https://supabase.com/privacy
+    </a>
+</p>
+
+<h2>6. Security Limitations</h2>
+
+<p>
+    Cloud synchronization is provided as a convenience feature and is
+    not designed for storing confidential or sensitive information.
+</p>
+
+<p>
+    The synchronization mechanism does not independently verify the
+    identity of users accessing individual note records. Consequently,
+    unauthorized parties may potentially access, modify, or delete
+    synchronized notes.
+</p>
+
+<div class="warning">
+    <strong>Important:</strong>
+    Users should never store passwords, personal information,
+    confidential material, or other sensitive data in their notes.
+</div>
+
+<p>
+    The extension does not guarantee the confidentiality, integrity,
+    or uninterrupted availability of synchronized information.
+    Users who do not accept these limitations should keep cloud
+    synchronization disabled.
+</p>
+
+<h2>7. Data Sharing and Analytics</h2>
+
+<p>
+    The extension does not intentionally sell user information or use
+    it for advertising or user profiling.
+</p>
+
+<p>
+    Information required for cloud synchronization is transmitted to
+    Supabase as described in this policy.
+</p>
+
+<h2>8. Data Retention and Deletion</h2>
+
+<p>
+    Information stored locally remains in the browser until it is
+    deleted by the user or the browser's storage is cleared.
+</p>
+
+<p>
+    Cloud-synchronized notes remain stored in Supabase until they are
+    deleted through the synchronization system or removed by the developer.
+</p>
+
+<p>
+    Disabling cloud synchronization does not automatically delete
+    information already stored in the cloud.
+</p>
+
+<p>
+    Users who wish to request deletion of their cloud-stored information
+    may contact the developer using the email address provided below.
+</p>
+
+<h2>9. User Responsibility</h2>
+
+<p>
+    Users are responsible for the information they choose to enter
+    into their notes.
+</p>
+
+<p>
+    By enabling cloud synchronization, users acknowledge that their
+    notes and associated identifiers will be transmitted to and stored
+    by an external service provider, subject to the security limitations
+    described in this policy.
+</p>
+
+<h2>10. Changes to This Policy</h2>
+
+<p>
+    This Privacy Policy may be updated when the extension's functionality
+    or data processing practices change.
+</p>
+
+<p>
+    The latest version will always be published at this URL.
+</p>
+
+<h2>11. Contact</h2>
+
+<p>
+    For questions, privacy requests, or requests concerning access to
+    or deletion of synchronized data, please contact the developer:
+</p>
+
+<p>
+    <strong>Email:</strong>
+    <a href="mailto:achextensions@gmail.com">achextensions@gmail.com</a>
+</p>
 
 </body>
 </html>
+```
